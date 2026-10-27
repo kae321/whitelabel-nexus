@@ -10,6 +10,7 @@ import {
   ArrowRight,
   Check,
 } from "lucide-react";
+import { LeadCaptureForm } from "@/components/lead-capture-form";
 
 const HERO_IMAGE =
   "https://vibe.filesafe.space/1793126053009197612/assets/961c85c9-9f14-44be-9899-e898514eca6b.png";
@@ -114,12 +115,7 @@ const PRICING = [
     price: "$29",
     period: "/user / month",
     description: "For small teams getting organized.",
-    features: [
-      "Up to 2,500 contacts",
-      "2 pipelines",
-      "Email automation",
-      "Basic reporting",
-    ],
+    features: ["Up to 2,500 contacts", "2 pipelines", "Email automation", "Basic reporting"],
     cta: "Start free trial",
     highlighted: false,
   },
@@ -181,9 +177,9 @@ function Index() {
               <span className="text-ember-gradient">CRM that works for you</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
-              Irisello brings your contacts, pipelines, appointments, and
-              automations into one place — so your team spends less time on
-              busywork and more time building relationships that close.
+              Irisello brings your contacts, pipelines, appointments, and automations into one place
+              — so your team spends less time on busywork and more time building relationships that
+              close.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
@@ -215,9 +211,7 @@ function Index() {
               <div className="font-display text-3xl font-bold text-foreground sm:text-4xl">
                 {stat.value}
               </div>
-              <div className="mt-1 text-sm text-muted-foreground">
-                {stat.label}
-              </div>
+              <div className="mt-1 text-sm text-muted-foreground">{stat.label}</div>
             </div>
           ))}
         </div>
@@ -230,8 +224,8 @@ function Index() {
             Everything your team needs to grow
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            One platform replaces a dozen disconnected tools — and the manual
-            work that comes with them.
+            One platform replaces a dozen disconnected tools — and the manual work that comes with
+            them.
           </p>
         </div>
 
@@ -270,9 +264,7 @@ function Index() {
           <div className="mt-14 grid gap-8 md:grid-cols-3">
             {STEPS.map((item) => (
               <div key={item.step} className="relative">
-                <div className="font-display text-5xl font-bold text-ember/30">
-                  {item.step}
-                </div>
+                <div className="font-display text-5xl font-bold text-ember/30">{item.step}</div>
                 <h3 className="mt-4 font-display text-xl font-semibold text-foreground">
                   {item.title}
                 </h3>
@@ -302,9 +294,7 @@ function Index() {
               key={plan.name}
               className={
                 "relative flex flex-col rounded-2xl border bg-card p-6 " +
-                (plan.highlighted
-                  ? "border-ember shadow-lg ring-1 ring-ember/20"
-                  : "border-border")
+                (plan.highlighted ? "border-ember shadow-lg ring-1 ring-ember/20" : "border-border")
               }
             >
               {plan.highlighted ? (
@@ -312,19 +302,13 @@ function Index() {
                   Most popular
                 </span>
               ) : null}
-              <h3 className="font-display text-lg font-semibold text-foreground">
-                {plan.name}
-              </h3>
-              <p className="mt-1 text-sm text-muted-foreground">
-                {plan.description}
-              </p>
+              <h3 className="font-display text-lg font-semibold text-foreground">{plan.name}</h3>
+              <p className="mt-1 text-sm text-muted-foreground">{plan.description}</p>
               <div className="mt-4 flex items-baseline gap-1">
                 <span className="font-display text-4xl font-bold text-foreground">
                   {plan.price}
                 </span>
-                <span className="text-sm text-muted-foreground">
-                  {plan.period}
-                </span>
+                <span className="text-sm text-muted-foreground">{plan.period}</span>
               </div>
               <ul className="mt-6 flex-1 space-y-3">
                 {plan.features.map((feature) => (
@@ -365,28 +349,32 @@ function Index() {
                 backgroundPosition: "center",
               }}
             />
-            <div className="relative mx-auto max-w-2xl">
-              <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Ready to grow with Irisello?
-              </h2>
-              <p className="mt-4 text-lg text-muted-foreground">
-                Join thousands of teams using Irisello to manage customer
-                relationships and close more deals.
-              </p>
-              <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-                <Link
-                  to="/"
-                  className="ember-gradient inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-ember-foreground shadow-md transition-opacity hover:opacity-90"
-                >
-                  Start free trial
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  to="/"
-                  className="inline-flex items-center justify-center rounded-lg border border-border bg-background px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-accent"
-                >
-                  Talk to sales
-                </Link>
+            <div className="relative mx-auto max-w-5xl">
+              <div className="grid items-center gap-10 lg:grid-cols-2">
+                <div className="text-center lg:text-left">
+                  <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+                    Ready to grow with Irisello?
+                  </h2>
+                  <p className="mt-4 text-lg text-muted-foreground">
+                    Join thousands of teams using Irisello to manage customer relationships and
+                    close more deals.
+                  </p>
+                  <ul className="mt-6 space-y-2.5 text-sm text-muted-foreground">
+                    <li className="flex items-center justify-center gap-2.5 lg:justify-start">
+                      <Check className="h-4 w-4 text-ember" />
+                      14-day free trial — no credit card
+                    </li>
+                    <li className="flex items-center justify-center gap-2.5 lg:justify-start">
+                      <Check className="h-4 w-4 text-ember" />
+                      Set up in minutes
+                    </li>
+                    <li className="flex items-center justify-center gap-2.5 lg:justify-start">
+                      <Check className="h-4 w-4 text-ember" />
+                      Cancel anytime
+                    </li>
+                  </ul>
+                </div>
+                <LeadCaptureForm />
               </div>
             </div>
           </div>

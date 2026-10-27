@@ -127,12 +127,10 @@ function TermsOfServicePage() {
             Terms of Service
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            These terms govern your use of Irisello. Please read them carefully
-            before using the Service.
+            These terms govern your use of Irisello. Please read them carefully before using the
+            Service.
           </p>
-          <p className="mt-4 text-sm text-muted-foreground">
-            Last updated: October 27, 2026
-          </p>
+          <p className="mt-4 text-sm text-muted-foreground">Last updated: October 27, 2026</p>
         </div>
       </section>
 
@@ -164,10 +162,9 @@ function TermsOfServicePage() {
                 Agreement Summary
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                These Terms of Service form a legally binding agreement between
-                you and Irisello governing your use of our platform. By using the
-                Service, you acknowledge that you have read, understood, and
-                agreed to be bound by these Terms.
+                These Terms of Service form a legally binding agreement between you and Irisello
+                governing your use of our platform. By using the Service, you acknowledge that you
+                have read, understood, and agreed to be bound by these Terms.
               </p>
             </div>
 
@@ -186,10 +183,7 @@ function TermsOfServicePage() {
                 </div>
                 <div className="mt-4 space-y-3">
                   {section.body.map((paragraph, i) => (
-                    <p
-                      key={i}
-                      className="text-sm leading-relaxed text-muted-foreground"
-                    >
+                    <p key={i} className="text-sm leading-relaxed text-muted-foreground">
                       {paragraph}
                     </p>
                   ))}
@@ -198,9 +192,7 @@ function TermsOfServicePage() {
             ))}
 
             <div className="rounded-2xl border border-border bg-card p-6">
-              <h2 className="font-display text-lg font-semibold text-foreground">
-                Contact Us
-              </h2>
+              <h2 className="font-display text-lg font-semibold text-foreground">Contact Us</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                 If you have questions about these Terms, contact us at{" "}
                 <a

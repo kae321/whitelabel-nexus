@@ -118,12 +118,10 @@ function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            Your privacy matters to us. This policy explains what information we
-            collect, how we use it, and the choices you have.
+            Your privacy matters to us. This policy explains what information we collect, how we use
+            it, and the choices you have.
           </p>
-          <p className="mt-4 text-sm text-muted-foreground">
-            Last updated: October 27, 2026
-          </p>
+          <p className="mt-4 text-sm text-muted-foreground">Last updated: October 27, 2026</p>
         </div>
       </section>
 
@@ -151,15 +149,12 @@ function PrivacyPolicyPage() {
           {/* Content */}
           <div className="space-y-12">
             <div className="rounded-2xl border border-border bg-card p-6">
-              <h2 className="font-display text-lg font-semibold text-foreground">
-                Overview
-              </h2>
+              <h2 className="font-display text-lg font-semibold text-foreground">Overview</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Irisello (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;)
-                operates a customer relationship management platform (the
-                &ldquo;Service&rdquo;). This Privacy Policy describes how we
-                collect, use, and protect information when you use the Service.
-                By using Irisello, you agree to the practices described here.
+                Irisello (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) operates a
+                customer relationship management platform (the &ldquo;Service&rdquo;). This Privacy
+                Policy describes how we collect, use, and protect information when you use the
+                Service. By using Irisello, you agree to the practices described here.
               </p>
             </div>
 
@@ -178,10 +173,7 @@ function PrivacyPolicyPage() {
                 </div>
                 <div className="mt-4 space-y-3">
                   {section.body.map((paragraph, i) => (
-                    <p
-                      key={i}
-                      className="text-sm leading-relaxed text-muted-foreground"
-                    >
+                    <p key={i} className="text-sm leading-relaxed text-muted-foreground">
                       {paragraph}
                     </p>
                   ))}
@@ -190,12 +182,9 @@ function PrivacyPolicyPage() {
             ))}
 
             <div className="rounded-2xl border border-border bg-card p-6">
-              <h2 className="font-display text-lg font-semibold text-foreground">
-                Contact Us
-              </h2>
+              <h2 className="font-display text-lg font-semibold text-foreground">Contact Us</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                If you have questions about this Privacy Policy or your data,
-                contact us at{" "}
+                If you have questions about this Privacy Policy or your data, contact us at{" "}
                 <a
                   href="mailto:privacy@irisello.example"
                   className="font-medium text-ember underline-offset-4 hover:underline"

@@ -24,9 +24,7 @@ function NotFoundComponent() {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">
-          Page not found
-        </h2>
+        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
         <p className="mt-2 text-sm text-muted-foreground">
           The page you're looking for doesn't exist or has been moved.
         </p>
@@ -57,8 +55,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
           This page didn't load
         </h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back
-          home.
+          Something went wrong on our end. You can try refreshing or head back home.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
@@ -161,12 +158,7 @@ function SiteHeader() {
       <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-2.5">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg ember-gradient text-ember-foreground shadow-sm">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              className="h-5 w-5"
-              aria-hidden="true"
-            >
+            <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5" aria-hidden="true">
               <path
                 d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3z"
                 fill="currentColor"
@@ -184,8 +176,7 @@ function SiteHeader() {
               key={link.to}
               to={link.to}
               activeProps={{
-                className:
-                  "text-foreground font-semibold",
+                className: "text-foreground font-semibold",
               }}
               inactiveProps={{
                 className: "text-muted-foreground hover:text-foreground",
@@ -212,7 +203,7 @@ function SiteHeader() {
           </Link>
         </div>
 
-<MobileNavClient />
+        <MobileNavClient />
       </div>
     </header>
   );
@@ -266,12 +257,7 @@ function SiteFooter() {
           <div className="max-w-sm">
             <Link to="/" className="flex items-center gap-2.5">
               <span className="flex h-8 w-8 items-center justify-center rounded-lg ember-gradient text-ember-foreground">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  className="h-5 w-5"
-                  aria-hidden="true"
-                >
+                <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5" aria-hidden="true">
                   <path
                     d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3z"
                     fill="currentColor"
@@ -283,8 +269,8 @@ function SiteFooter() {
               </span>
             </Link>
             <p className="mt-4 text-sm text-muted-foreground">
-              The all-in-one CRM platform that helps teams manage contacts,
-              automate workflows, and grow customer relationships.
+              The all-in-one CRM platform that helps teams manage contacts, automate workflows, and
+              grow customer relationships.
             </p>
           </div>
 
@@ -367,9 +353,7 @@ function SiteFooter() {
           <p className="text-xs text-muted-foreground">
             &copy; {new Date().getFullYear()} Irisello. All rights reserved.
           </p>
-          <p className="text-xs text-muted-foreground">
-            Built for teams that close.
-          </p>
+          <p className="text-xs text-muted-foreground">Built for teams that close.</p>
         </div>
       </div>
     </footer>
