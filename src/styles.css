@@ -935,3 +935,114 @@
   box-shadow: 0 8px 25px color-mix(in oklab, var(--ember) 30%, transparent);
   opacity: 0.95;
 }
+
+/* ===== Add-on services (pricing page) ===== */
+.addon-section {
+  max-width: 75rem;
+  margin: 4rem auto 0;
+  padding-inline: 1rem;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .addon-section {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .addon-section {
+    padding-inline: 2rem;
+  }
+}
+
+.addon-section h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.5vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--color-foreground);
+  margin: 0 0 0.75rem;
+}
+
+.addon-subtitle {
+  font-size: 1.125rem;
+  color: var(--color-muted-foreground);
+  margin: 0 0 2.5rem;
+}
+
+.addon-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .addon-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .addon-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.addon-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.addon-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: left;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.addon-card:hover {
+  border-color: color-mix(in oklab, var(--ember) 60%, var(--color-border));
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px color-mix(in oklab, var(--ember) 18%, transparent);
+}
+
+.addon-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--color-ember);
+  margin-bottom: 1rem;
+  flex-shrink: 0;
+}
+
+.addon-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-foreground);
+  margin: 0 0 0.5rem;
+}
+
+.addon-price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-foreground);
+  margin: 0 0 0.75rem;
+}
+
+.addon-description {
+  font-size: 0.875rem;
+  color: var(--color-muted-foreground);
+  line-height: 1.5;
+  margin: 0;
+}

@@ -1,6 +1,15 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { Check } from "lucide-react";
+import {
+  Check,
+  Megaphone,
+  PenLine,
+  TrendingUp,
+  ShoppingCart,
+  CalendarDays,
+  Workflow,
+  type LucideIcon,
+} from "lucide-react";
 
 export const Route = createFileRoute("/pricing")({
   head: () => ({
@@ -9,7 +18,7 @@ export const Route = createFileRoute("/pricing")({
       {
         name: "description",
         content:
-          "Choose the Irisello plan that fits your business. No hidden fees, no surprises — monthly or annual billing with a 20% yearly discount.",
+          "Choose the Irisello plan that fits your business. No hidden fees, no surprises — monthly or annual billing with a 20% yearly discount, plus optional add-on services.",
       },
       {
         property: "og:title",
@@ -18,7 +27,7 @@ export const Route = createFileRoute("/pricing")({
       {
         property: "og:description",
         content:
-          "Starter, Professional, and Ultimate plans with transparent monthly and annual pricing. No hidden fees.",
+          "Starter, Professional, and Ultimate plans with transparent monthly and annual pricing, plus add-on services. No hidden fees.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -82,6 +91,65 @@ const PLANS: Plan[] = [
   },
 ];
 
+type Addon = {
+  name: string;
+  price: string;
+  description: string;
+  href: string;
+  icon: LucideIcon;
+};
+
+const ADDONS: Addon[] = [
+  {
+    name: "Facebook/Google Ads",
+    price: "$497/month",
+    description:
+      "Professional ad campaign setup and management. Includes creative design, targeting, and monthly optimization. Ad spend billed separately.",
+    href: "https://irisello.com/facebook-google-ads---ad-ons",
+    icon: Megaphone,
+  },
+  {
+    name: "Content Creation",
+    price: "$297/month",
+    description:
+      "8 social media posts per month with graphics. Includes captions, hashtags, and scheduled posting to your platforms.",
+    href: "https://irisello.com/content-creation---ad-ons",
+    icon: PenLine,
+  },
+  {
+    name: "SEO Optimization",
+    price: "$397/month",
+    description:
+      "Monthly SEO improvements including keyword research, content optimization, local SEO, and Google Business Profile management.",
+    href: "https://irisello.com/seo-optimization---ad-ons",
+    icon: TrendingUp,
+  },
+  {
+    name: "E-commerce Store",
+    price: "$1,997 setup",
+    description:
+      "Complete online store with product catalog, shopping cart, payment processing, and inventory management. Plus $97/month hosting.",
+    href: "https://irisello.com/e-commerce-store---ad-ons",
+    icon: ShoppingCart,
+  },
+  {
+    name: "Advanced Booking",
+    price: "$197/month",
+    description:
+      "Multi-staff scheduling, resource management, package booking, membership systems, and class/group booking capabilities.",
+    href: "https://irisello.com/advanced-booking---ad-ons",
+    icon: CalendarDays,
+  },
+  {
+    name: "Custom Integration",
+    price: "Starting at $497",
+    description:
+      "Connect your existing tools and software. Pricing varies based on complexity. Examples: Zapier, QuickBooks, specialized industry software.",
+    href: "https://irisello.com/custom-integration---ad-ons",
+    icon: Workflow,
+  },
+];
+
 function PricingPage() {
   const [yearly, setYearly] = useState(false);
 
@@ -137,6 +205,34 @@ function PricingPage() {
           ))}
         </div>
       </div>
+
+      {/* Add-on services */}
+      <section className="addon-section">
+        <h2>Add-On Services</h2>
+        <p className="addon-subtitle">Enhance any package with these powerful add-ons</p>
+
+        <div className="addon-grid">
+          {ADDONS.map((addon) => {
+            const Icon = addon.icon;
+            return (
+              <a
+                key={addon.name}
+                href={addon.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="addon-card-link"
+              >
+                <div className="addon-card">
+                  <Icon className="addon-icon" aria-hidden="true" />
+                  <h3>{addon.name}</h3>
+                  <div className="addon-price">{addon.price}</div>
+                  <p className="addon-description">{addon.description}</p>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      </section>
     </div>
   );
 }
