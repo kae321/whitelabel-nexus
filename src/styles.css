@@ -186,3 +186,159 @@
   background-clip: text;
   color: transparent;
 }
+
+/* ===== Class-based hero section ===== */
+.irisello-hero-section {
+  position: relative;
+  overflow: hidden;
+  padding-block: 6rem 5rem;
+}
+
+@media (min-width: 1024px) {
+  .irisello-hero-section {
+    padding-block: 8rem 6rem;
+  }
+}
+
+.irisello-hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    55% 70% at 18% 0%,
+    color-mix(in oklab, var(--ember) 14%, transparent),
+    transparent 70%
+  );
+}
+
+.irisello-hero-section .container {
+  position: relative;
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .irisello-hero-section .container {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .irisello-hero-section .container {
+    padding-inline: 2rem;
+  }
+}
+
+.irisello-hero-section .hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  border: 1px solid var(--color-border);
+  background: color-mix(in oklab, var(--color-card) 60%, transparent);
+  padding: 0.375rem 0.875rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-muted-foreground);
+  backdrop-filter: blur(8px);
+}
+
+.irisello-hero-section .hero-badge svg {
+  color: var(--color-ember);
+}
+
+.irisello-hero-section h1 {
+  font-family: var(--font-display);
+  margin-top: 1.5rem;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--color-foreground);
+}
+
+.irisello-hero-section .hero-subtitle {
+  margin-top: 1.5rem;
+  max-width: 40rem;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--color-muted-foreground);
+}
+
+.irisello-hero-section .hero-buttons {
+  margin-top: 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+}
+
+.irisello-hero-section .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    opacity 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.irisello-hero-section .btn-primary {
+  background-image: linear-gradient(135deg, var(--ember) 0%, var(--ember-glow) 100%);
+  color: var(--color-ember-foreground);
+  box-shadow: 0 8px 24px -10px color-mix(in oklab, var(--ember) 70%, transparent);
+}
+
+.irisello-hero-section .btn-primary:hover {
+  opacity: 0.9;
+}
+
+.irisello-hero-section .btn-secondary {
+  border: 1px solid var(--color-border);
+  background: var(--color-card);
+  color: var(--color-foreground);
+}
+
+.irisello-hero-section .btn-secondary:hover {
+  background: var(--color-accent);
+}
+
+.irisello-hero-section .hero-stats {
+  margin-top: 3.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 40rem;
+}
+
+@media (min-width: 640px) {
+  .irisello-hero-section .hero-stats {
+    grid-template-columns: repeat(3, auto);
+    gap: 2.5rem;
+  }
+}
+
+.irisello-hero-section .stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.irisello-hero-section .stat-value {
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-foreground);
+}
+
+.irisello-hero-section .stat-label {
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+  color: var(--color-muted-foreground);
+}

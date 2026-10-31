@@ -1,15 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  Users,
-  Workflow,
-  CalendarClock,
-  BarChart3,
-  Mail,
-  ShieldCheck,
-  Zap,
-  ArrowRight,
-  Check,
-} from "lucide-react";
+import { Users, Workflow, CalendarClock, BarChart3, Mail, ShieldCheck, Check } from "lucide-react";
 import { LeadCaptureForm } from "@/components/lead-capture-form";
 
 const HERO_IMAGE =
@@ -156,52 +146,77 @@ function Index() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-30"
-          style={{
-            backgroundImage: `url(${HERO_IMAGE})`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-          }}
-        />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/40 via-background/70 to-background" />
-        <div className="relative mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
-          <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur">
-              <Zap className="h-3.5 w-3.5 text-ember" />
-              The all-in-one CRM platform
-            </span>
-            <h1 className="mt-6 font-display text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-              Close more deals with a{" "}
-              <span className="text-ember-gradient">CRM that works for you</span>
-            </h1>
-            <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
-              Irisello brings your contacts, pipelines, appointments, and automations into one place
-              — so your team spends less time on busywork and more time building relationships that
-              close.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <Link
-                to="/"
-                className="ember-gradient inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-ember-foreground shadow-md transition-opacity hover:opacity-90"
+      <div className="irisello-hero-section">
+        <div className="container">
+          <span className="hero-badge">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M10.07 16.94A4.32 4.32 0 0 1 12 16a4.32 4.32 0 0 1 1.93.44" />
+              <path d="M16 8.5a4.5 4.5 0 0 1-8 0c0-1.07.7-2.3 2.1-3.2a4.5 4.5 0 0 1 3.8 0c1.4.9 2.1 2.13 2.1 3.2z" />
+              <path d="M14.5 10.5h.01" />
+              <path d="M9.5 10.5h.01" />
+              <path d="M12 20a10 10 0 1 1 0-20 10 10 0 0 1 0 20zM2 12h3" />
+              <path d="M19 12h3" />
+            </svg>
+            #1 CRM for Growing Businesses
+          </span>
+
+          <h1>Unify Your Sales &amp; Marketing in One Powerful Platform</h1>
+
+          <p className="hero-subtitle">
+            Irisello combines advanced CRM capabilities with integrated marketing automation to help
+            you attract, engage, and delight customers at every stage of their journey.
+          </p>
+
+          <div className="hero-buttons">
+            <a href="#trial" className="btn btn-primary">
+              Start Free Trial &rarr;
+            </a>
+            <a href="#demo" className="btn btn-secondary">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
               >
-                Start free trial
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                to="/"
-                className="inline-flex items-center justify-center rounded-lg border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-accent"
-              >
-                Book a demo
-              </Link>
+                <polygon points="5 3 19 12 5 21 5 3" />
+              </svg>
+              Watch Demo
+            </a>
+          </div>
+
+          <div className="hero-stats">
+            <div className="stat-item">
+              <span className="stat-value">50,000+</span>
+              <span className="stat-label">Active Users</span>
             </div>
-            <p className="mt-4 text-xs text-muted-foreground">
-              No credit card required &middot; 14-day free trial
-            </p>
+            <div className="stat-item">
+              <span className="stat-value">4.9/5</span>
+              <span className="stat-label">Customer Rating</span>
+            </div>
+            <div className="stat-item">
+              <span className="stat-value">98%</span>
+              <span className="stat-label">Satisfaction Rate</span>
+            </div>
           </div>
         </div>
-      </section>
+      </div>
 
       {/* Stats */}
       <section className="border-y border-border/60 bg-card/40">
@@ -218,7 +233,10 @@ function Index() {
       </section>
 
       {/* Features */}
-      <section className="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+      <section
+        id="demo"
+        className="mx-auto w-full max-w-7xl scroll-mt-20 px-4 py-20 sm:px-6 lg:px-8 lg:py-28"
+      >
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             Everything your team needs to grow
