@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Users, Workflow, CalendarClock, BarChart3, Mail, ShieldCheck, Check } from "lucide-react";
 import { LeadCaptureForm } from "@/components/lead-capture-form";
+import { AppScroller } from "@/components/app-scroller";
 
 const HERO_IMAGE =
   "https://vibe.filesafe.space/1793126053009197612/assets/961c85c9-9f14-44be-9899-e898514eca6b.png";
@@ -230,6 +231,11 @@ function Index() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* App scroller */}
+      <section className="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+        <AppScroller />
       </section>
 
       {/* Features */}
