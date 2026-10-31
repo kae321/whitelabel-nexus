@@ -15,6 +15,7 @@ import { reportVibeError } from "../lib/vibe-error-reporting";
 
 const NAV_LINKS = [
   { label: "Home", to: "/" },
+  { label: "Pricing", to: "/pricing" },
   { label: "Privacy Policy", to: "/privacy-policy" },
   { label: "Terms of Service", to: "/terms-of-service" },
 ] as const;
@@ -288,7 +289,7 @@ function SiteFooter() {
                 </li>
                 <li>
                   <Link
-                    to="/"
+                    to="/pricing"
                     className="text-muted-foreground transition-colors hover:text-foreground"
                   >
                     Pricing

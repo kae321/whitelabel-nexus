@@ -310,6 +310,14 @@ function Index() {
           <p className="mt-4 text-lg text-muted-foreground">
             Start free. Upgrade when your team is ready to scale.
           </p>
+          <div className="mt-6">
+            <Link
+              to="/pricing"
+              className="ember-gradient inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold text-ember-foreground shadow-sm transition-opacity hover:opacity-90"
+            >
+              View full pricing &rarr;
+            </Link>
+          </div>
         </div>
 
         <div className="mt-14 grid gap-6 lg:grid-cols-3">
